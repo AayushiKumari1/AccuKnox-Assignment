@@ -3,14 +3,13 @@ Problem 2: Data processing and visualization.
 Fetch student data from an API, calculate the average test score and draw a bar chart.
 
 Assumptions:
-- No real "test scores" API was specified, so there are two modes:
-  1. SCORES_API_URL is set -> scores are fetched from that API. Expected JSON:
-     [{"name": "Asha", "score": 82}, ...]  (for example a raw JSON file on GitHub).
-  2. SCORES_API_URL is empty (default) -> student names are fetched from the public
-     JSONPlaceholder /users endpoint (10 students). That API has no score field,
-     so demonstration scores are assigned to the students in order.
-- Records without a name or a numeric score are skipped.
-- The chart is saved as student_scores.png and also shown on screen.
+- Since no specific API for student test scores was provided, I have considered two possible cases:
+    1.If a scores API URL is provided, student names and scores are fetched directly from that API.
+    2.If no scores API URL is provided, student details are fetched from the public JSONPlaceholder /users API. 
+- Since this API does not provide test scores, sample scores are assigned to the students for demonstration purposes.
+- Records with a missing student name or an invalid/non-numeric score are skipped.
+
+The bar chart is saved as student_scores.png and is also displayed on the screen.
 """
 
 import requests

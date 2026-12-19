@@ -3,12 +3,14 @@ Problem 1: API data retrieval and storage.
 Fetch books from a REST API, store them in a local SQLite database, display them.
 
 Assumptions:
-- API: Open Library search (public, no API key). Query "python", first 10 results.
-- Fields used: title, author_name (several authors are joined with commas),
-  first_publish_year.
-- A missing author is stored as "Unknown"; a missing year is stored as NULL.
-- Duplicates (same title + author + year, where a missing year counts as one
-  value) are ignored, so the script is safe to run many times.
+
+- The Open Library API is used to fetch book details. No API key is required.
+- The search keyword is "Python", and the first 10 results are selected.
+- The book title, author name, and publication year are collected.
+- Missing author names are stored as "Unknown".
+- Missing publication years are stored as NULL.
+- Duplicate records with the same title, author, and publication year are skipped.
+
 """
 
 import sqlite3
