@@ -15,22 +15,25 @@ C = Little or no understanding
 
 ## 2. Key Architectural Components of an LLM-Based Chatbot
 
-### 1. Client and API Layer
-The user interacts with the chatbot through a web or chat interface. The message is sent to the backend, which processes the request and communicates with the LLM. The generated response is then displayed to the user.
-
-### 2. Conversation Memory
+### 1. User Interface (Frontend)
+Allows users to enter questions and view the chatbot's responses. It can be built with React or other frontend technologies.
+ 
+### 2. Backend / API Layer
+Connects the frontend with the LLM. It receives user messages, handles authentication, processes requests, and sends the generated response back to the frontend.
+ 
+### 3. Conversation Memory
 The chatbot stores previous conversations in a database so that it can remember what the user discussed earlier. Recent messages are stored directly.
 
-### 3. Retrieval (RAG)
+### 4. Retrieval (RAG)
 RAG helps the chatbot find relevant information from stored documents. Documents are divided into smaller parts, converted into numerical representations called embeddings, and stored in a vector database. When a user asks a question, the system searches for related information and retrieves the most relevant parts to help the LLM generate an answer.
 
-### 4. Prompt Builder
+### 5. Prompt Builder
 The prompt builder combines the chatbot's instructions, previous conversation, retrieved information, and the user's current question. This information is sent together to the LLM.
 
-### 5. LLM Model
+### 6. LLM Model
 The LLM is the main component that understands the user's question and generates a suitable response. The generated response is sent back through the backend and displayed to the user through the frontend.
 
-### 6. Logging and Evaluation
+### 7. Logging and Evaluation
 This component monitors the chatbot's performance by tracking response time, API usage, errors, and user feedback. It helps identify issues and improve the quality of responses.
 
 ### High-Level Working Approach
