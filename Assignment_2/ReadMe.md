@@ -15,6 +15,8 @@ C = Little or no understanding
 
 ## 2. Key Architectural Components of an LLM-Based Chatbot
 
+![LLM Chatbot Architecture](LLM_Chatbot_Architecture.png)
+
 ### 1. User Interface (Frontend)
 Allows users to enter questions and view the chatbot's responses. It can be built with React or other frontend technologies.
  
