@@ -76,9 +76,9 @@ Unlike traditional databases that rely on exact keyword matching, vector databas
 
  An E-Commerce Application where customers often ask about:
 
-Return and refund policies
-Cancellation policies
-Product details
+Return and refund policies ,
+Cancellation policies ,
+Product details , 
 Order tracking
 
 Instead of manually answering every query, we can develop an AI-powered customer support chatbot using an LLM and a vector database.
