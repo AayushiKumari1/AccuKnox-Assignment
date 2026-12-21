@@ -6,7 +6,6 @@ Assumptions:
 
 - The Open Library API is used to fetch book details. No API key is required.
 - The search keyword is "Python", and the first 10 results are selected.
-- The book title, author name, and publication year are collected.
 - Missing author names are stored as "Unknown".
 - Missing publication years are stored as NULL.
 - Duplicate records with the same title, author, and publication year are skipped.
@@ -79,8 +78,9 @@ def display_books(conn):
         "SELECT id, title, author, publication_year FROM books ORDER BY id"
     ).fetchall()
 
-    print("\n========== BOOK RECORDS ==========")
+    print("\n ------------- BOOK RECORDS -------------")
     for id_, title, author, year in records:
+        
         print("ID:", id_)
         print("Title:", title)
         print("Author:", author)
