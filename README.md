@@ -21,9 +21,3 @@ cd Assignment_1/Question_1 && python main.py
 cd ../Question_2 && python main.py
 cd ../Question_3 && python main.py
 ```
-
-| Question | Output |
-| --- | --- |
-| 1. API data retrieval and storage | `books.db`, and the books printed in the terminal |
-| 2. Data processing and visualization | Average score in the terminal, and `student_scores.png` |
-| 3. CSV data import to a database | `users.db`, inserted and skipped counts, and the table printed |
