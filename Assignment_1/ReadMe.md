@@ -2,7 +2,7 @@
 
 ## 4. Most Complex Python Code
 
-[chatbot_service.py](https://github.com/AayushiKumari1/AI-Powered-DSA-Learning-Platform/blob/main/app/utils/chatbot_service.py) (EduMentor, a group project in which I built the AI part)
+[chatbot_service.py](https://github.com/AayushiKumari1/AI-Powered-DSA-Learning-Platform/blob/main/app/utils/chatbot_service.py) (EduMentor Project)
 It routes each request to a Gemini Flash or Pro model and gives hints in levels: pattern, approach, pseudocode, then code.
 
 ## 5. Most Complex Database Code
