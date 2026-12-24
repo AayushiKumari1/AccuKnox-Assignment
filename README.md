@@ -1,8 +1,5 @@
 # AccuKnox AI Security Engineer Trainee: Assignment
 
-**Candidate:** Aayushi Kumari
-**Video walkthrough (4 min):**
-
 ## Repository structure
 
 | Folder | Contents |
